@@ -1,0 +1,7 @@
+file,clean_file,genre_orig,score_orig,file_orig,freq_orig,genre_clean,score_clean,file_clean,freq_clean,freq_delta
+gen_cafe_mix.wav,clean_gen_cafe_mix.wav,Experimental,0.1747460961341858,108059.mp3,150.0,Experimental,0.17509105801582336,108059.mp3,150.0,0.0
+gen_chord.wav,clean_gen_chord.wav,Experimental,0.17443010210990906,108059.mp3,392.0,Rock,0.23259609937667847,130692.mp3,0.0,-392.0
+gen_drone.wav,clean_gen_drone.wav,Experimental,0.17421036958694458,108059.mp3,440.0,Rock,0.23259609937667847,130692.mp3,0.0,-440.0
+gen_noise.wav,clean_gen_noise.wav,Experimental,0.17556864023208618,108059.mp3,8834.4,Experimental,0.17435945570468903,108059.mp3,6.794699825986078,-8827.605300174013
+gen_rhythm.wav,clean_gen_rhythm.wav,Experimental,0.17575794458389282,108059.mp3,1209.6000000000001,Experimental,0.17523393034934998,108059.mp3,7644.237148346867,6434.6371483468665
+gen_scifi.wav,clean_gen_scifi.wav,Experimental,0.17508456110954285,108059.mp3,280.0,Experimental,0.17511796951293945,108059.mp3,534.9826892401392,254.98268924013917

@@ -1,0 +1,9 @@
+torch
+torchaudio
+librosa
+numpy
+scipy
+pandas
+matplotlib
+noisereduce
+soundfile

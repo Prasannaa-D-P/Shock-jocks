@@ -1,0 +1,11 @@
+item
+librosa
+numpy
+torch
+matplotlib
+soundfile
+torchaudio
+e:/fma_small/code/aug_original.png
+e:/fma_small/code/aug_view1.png
+e:/fma_small/code/aug_view2.png
+e:/fma_small/code/processed_tensor.pt
