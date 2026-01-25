@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets & Large Files
+data/
+gen_ai_input/
+output_sorted/
+
+# Generated Assets
+*.pkl
+*.pt
+code/checkpoints/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Optional: Ignore generated plots and CSVs if only code is desired
+# plots/
+# *.csv
